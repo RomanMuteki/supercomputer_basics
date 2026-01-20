@@ -1,0 +1,5 @@
+﻿cl : command line  warning D9025: overriding '/openmp' with '/openmp:llvm'
+  main.cpp
+A:\educ\supercomp\openmp\openmp\main.cpp(174,16): warning C4101: 'xi': unreferenced local variable
+A:\educ\supercomp\openmp\openmp\main.cpp(175,16): warning C4101: 'fxi': unreferenced local variable
+  openmp.vcxproj -> A:\educ\supercomp\openmp\x64\Debug\openmp.exe

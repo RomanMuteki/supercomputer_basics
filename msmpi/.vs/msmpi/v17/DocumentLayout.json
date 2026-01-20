@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\educ\\supercomp\\msmpi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8ED2CD63-6970-4896-946C-D3F342D3261E}|4\\4.vcxproj|A:\\educ\\supercomp\\msmpi\\4\\mpi4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8ED2CD63-6970-4896-946C-D3F342D3261E}|4\\4.vcxproj|solutionrelative:4\\mpi4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{500D1D7C-BF5E-4875-A3F9-E292EF634753}|6\\6.vcxproj|A:\\educ\\supercomp\\msmpi\\6\\mpi6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{500D1D7C-BF5E-4875-A3F9-E292EF634753}|6\\6.vcxproj|solutionrelative:6\\mpi6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "mpi6.cpp",
+              "DocumentMoniker": "A:\\educ\\supercomp\\msmpi\\6\\mpi6.cpp",
+              "RelativeDocumentMoniker": "6\\mpi6.cpp",
+              "ToolTip": "A:\\educ\\supercomp\\msmpi\\6\\mpi6.cpp",
+              "RelativeToolTip": "6\\mpi6.cpp",
+              "ViewState": "AQIAAFIBAAAAAAAAAAAowKwBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-19T07:40:12.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "mpi4.cpp",
+              "DocumentMoniker": "A:\\educ\\supercomp\\msmpi\\4\\mpi4.cpp",
+              "RelativeDocumentMoniker": "4\\mpi4.cpp",
+              "ToolTip": "A:\\educ\\supercomp\\msmpi\\4\\mpi4.cpp",
+              "RelativeToolTip": "4\\mpi4.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-15T13:30:25.419Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

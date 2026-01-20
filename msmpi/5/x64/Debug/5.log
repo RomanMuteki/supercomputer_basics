@@ -1,0 +1,4 @@
+﻿  mpi5.cpp
+A:\educ\supercomp\msmpi\5\mpi5.cpp(21,18): warning C4244: 'initializing': conversion from 'unsigned int' to 'float', possible loss of data
+A:\educ\supercomp\msmpi\5\mpi5.cpp(25,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  5.vcxproj -> A:\educ\supercomp\msmpi\x64\Debug\5.exe
